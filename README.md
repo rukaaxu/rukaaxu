@@ -6,9 +6,7 @@
 
 I'm an **Illustrator** and **UI Designer** focused on creating functional, aesthetic, and intuitive interfaces. Currently, I'm bridging the gap between my visual background and Frontend Development, sharpening my coding skills to turn layouts into real, fluid, and high-impact applications.
 
-<p align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHNhbDF3eHMyc2U0NjNoa3NobG1oMDF2cDEyd2o3MzNoNHZ5NzZnYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ispEc1253326c/giphy.gif" alt="Texto Alternativo">
-</p>
+![FMA](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHNhbDF3eHMyc2U0NjNoa3NobG1oMDF2cDEyd2o3MzNoNHZ5NzZnYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ispEc1253326c/giphy.gif)
 
 ---
 
